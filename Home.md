@@ -12,7 +12,7 @@ This utility provides a simple yet effective Finite State Machine implementation
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-perl-util-statemachine/blob/master/VERSION)
 
 ## Platforms / Technologies
-* [Perl](http://en.wikipedia.org/wiki/Perl)
+* [Perl](http://en.wikipedia.org/wiki/Perl) 5
 
 ## License
 * PureMVC Perl Utility - StateMachine (Ported) - Copyright © 2011 Frederic Sullet  
