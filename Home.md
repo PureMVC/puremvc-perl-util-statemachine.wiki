@@ -1,7 +1,7 @@
 ## [PureMVC](http://puremvc.github.com/) [Perl](https://github.com/PureMVC/puremvc-perl-standard-framework/wiki) Utility: State Machine
 This utility provides a simple yet effective Finite State Machine implementation, which allows the definition of discrete states, and the valid transitions to other states available from any given state, and the actions which trigger the transitions. A mechanism is provided for defining the entire state machine in XML and having a fully populated StateMachine injected into the PureMVC app. Standard and MultiCore versions are included.
 
-* [Discussion](http://forums.puremvc.org/index.php)
+* [Discussion](http://forums.puremvc.org/index.php?topic=2058.0)
 * [State Machine Overview Presentation](http://puremvc.tv/#P003/)
 
 ## API Docs
@@ -12,7 +12,7 @@ This utility provides a simple yet effective Finite State Machine implementation
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-perl-util-statemachine/blob/master/VERSION)
 
 ## Platforms / Technologies
-* [Perl](http://en.wikipedia.org/wiki/Perl) 5
+* [Perl](http://en.wikipedia.org/wiki/Perl)
 
 ## License
 * PureMVC Perl Utility - StateMachine (Ported) - Copyright © 2011 Frederic Sullet  
